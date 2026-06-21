@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>FWC 2026 — Результаты матчей</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f2f4f8;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 40px 20px;
+            color: #1e293b;
+        }
+
+        .card {
+            max-width: 680px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            border: 1px solid #e9edf2;
+        }
+
+        .header {
+            padding: 24px 28px 12px 28px;
+            border-bottom: 1px solid #eff3f8;
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f172a;
+            display: inline;
+        }
+
+        .stage-badge {
+            font-size: 14px;
+            font-weight: 600;
+            color: #2563eb;
+            background: #eef2ff;
+            padding: 4px 14px;
+            border-radius: 30px;
+            letter-spacing: 0.4px;
+            white-space: nowrap;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #5b6e8c;
+            margin-top: 6px;
+            width: 100%;
+        }
+
+        /* Таблица */
+        .match-table-wrapper {
+            padding: 20px 28px 24px 28px;
+            border-bottom: 1px solid #eef2f8;
+        }
+
+        .match-table-wrapper:last-child {
+            border-bottom: none;
+        }
+
+        .match-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            table-layout: fixed;
+        }
+
+        .match-table .col-team {
+            width: 50%;
+        }
+
+        .match-table .col-score {
+            width: 22%;
+            text-align: center;
+        }
+
+        .match-table .col-date {
+            width: 28%;
+            text-align: right;
+        }
+
+        .match-table th {
+            padding: 8px 8px 8px 0;
+            font-weight: 600;
+            color: #0f172a;
+            border-bottom: 2px solid #d1d5db;
+            text-align: left;
+        }
+
+        .match-table th.col-score-header {
+            text-align: center;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .match-table th.col-date-header {
+            text-align: right;
+            padding-right: 0;
+        }
+
+        .match-table td {
+            padding: 8px 8px 8px 0;
+            border-bottom: 1px solid #eef2f8;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .match-table td.col-score {
+            text-align: center;
+            font-weight: 600;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .match-table td.col-date {
+            text-align: right;
+            padding-right: 0;
+        }
+
+        .match-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .match-table .flag {
+            margin-right: 6px;
+        }
+
+        .match-table .winner-row td {
+            font-weight: 600;
+            color: #2563eb;
+        }
+
+        .match-table .draw-result {
+            font-weight: 600;
+            color: #2563eb;
+        }
+
+        .footer {
+            background: #fafdff;
+            padding: 20px 28px;
+            text-align: center;
+            border-top: 1px solid #eef2f8;
+            font-size: 13px;
+            color: #5b6e8c;
+        }
+
+        .sponsor-line {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #1e3a5f;
+            background: #eef2ff;
+            display: inline-block;
+            padding: 4px 16px;
+            border-radius: 40px;
+            margin-bottom: 12px;
+        }
+
+        .footer a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 550px) {
+            body { padding: 16px; }
+            .header h1 { font-size: 22px; }
+            .match-table-wrapper { padding: 16px; }
+            .match-table { font-size: 13px; }
+            .match-table th, .match-table td { padding: 6px 6px 6px 0; }
+            .match-table .col-team { width: 45%; }
+            .match-table .col-score { width: 25%; }
+            .match-table .col-date { width: 30%; }
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="header">
+        <h1>🏆 FWC 2026</h1>
+        <span class="stage-badge">2 гр.этап</span>
+        <p>Групповой этап — официальные результаты</p>
+    </div>
+
+    <!-- ====== МАТЧ 1 ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇨🇿</span> Чехия</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇿🇦</span> ЮАР</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score draw-result">Ничья</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 2 ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇨🇭</span> Швейцария</td>
+                    <td class="col-score">4</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇧🇦</span> Босния и Герцеговина</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Швейцария</td>
+                    <td class="col-date">18.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 3 ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇨🇦</span> Канада</td>
+                    <td class="col-score">6</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇶🇦</span> Катар</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Канада</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 4 ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇲🇽</span> Мексика</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇰🇷</span> Южная Корея</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Мексика</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 5: США — Австралия ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇺🇸</span> США</td>
+                    <td class="col-score">2</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇦🇺</span> Австралия</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">США</td>
+                    <td class="col-date">19.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 6: Шотландия — Марокко ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span> Шотландия</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇲🇦</span> Марокко</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Марокко</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 7: Бразилия — Гаити ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇧🇷</span> Бразилия</td>
+                    <td class="col-score">3</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇭🇹</span> Гаити</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Бразилия</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 8: Турция — Парагвай ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇹🇷</span> Турция</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇵🇾</span> Парагвай</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Парагвай</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 9: Нидерланды — Швеция ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇳🇱</span> Нидерланды</td>
+                    <td class="col-score">5</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇸🇪</span> Швеция</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Нидерланды</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 10: Германия — Кот-д'Ивуар ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇩🇪</span> Германия</td>
+                    <td class="col-score">2</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇨🇮</span> Кот-д'Ивуар</td>
+                    <td class="col-score">1</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Германия</td>
+                    <td class="col-date">20.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 11: Эквадор — Кюрасао ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇪🇨</span> Эквадор</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇨🇼</span> Кюрасао</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score draw-result">Ничья</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 12: Тунис — Япония ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇹🇳</span> Тунис</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇯🇵</span> Япония</td>
+                    <td class="col-score">4</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Япония</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ====== МАТЧ 13: Испания — Саудовская Аравия ====== -->
+    <div class="match-table-wrapper">
+        <table class="match-table">
+            <colgroup>
+                <col class="col-team">
+                <col class="col-score">
+                <col class="col-date">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Команда</th>
+                    <th class="col-score-header">Счёт</th>
+                    <th class="col-date-header">Дата</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="flag">🇪🇸</span> Испания</td>
+                    <td class="col-score">4</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr>
+                    <td><span class="flag">🇸🇦</span> Саудовская Аравия</td>
+                    <td class="col-score">0</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+                <tr class="winner-row">
+                    <td>Кто выиграл?</td>
+                    <td class="col-score">Испания</td>
+                    <td class="col-date">21.06.26</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        <div class="sponsor-line">🏅 СПОНСОР — FIFA 🏅</div>
+        ⚽ Официальные данные ЧМ-2026<br>
+        🏆 Трофей Кубка мира — <a href="https://www.fifa.com" target="_blank">FIFA.com</a>
+    </div>
+</div>
+</body>
+</html>
